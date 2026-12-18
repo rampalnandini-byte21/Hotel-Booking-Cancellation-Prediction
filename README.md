@@ -59,3 +59,12 @@ Models’ performance may have been positively impacted by identical rows in the
  - Scikit-learn 
  - Jupyter Notebook 
  - Visual Studio Code
+
+## Dataset Setup
+
+Download the Hotel Booking Demand dataset from:
+
+https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
+
+Create a folder named "data" in the project directory and place the downloaded "hotel_bookings.csv" file inside it before running the Jupyter notebook.
+Expected file path: "data/hotel_bookings.csv"
